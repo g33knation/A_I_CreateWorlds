@@ -1,0 +1,16 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+pydantic==1.10.12
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Optional semantic search (install separately if needed)
+# Note: chromadb 0.3.29 requires fastapi==0.85.1 (conflict)
+# Use: pip install chromadb sentence-transformers
+# chromadb==0.3.29
+# sentence-transformers==2.2.2
+
+# Coqui TTS (optional, used by /tts). Install only if you want TTS.
+# TTS==0.13.3
+# soundfile==0.12.1
+# numpy

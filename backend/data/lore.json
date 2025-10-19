@@ -1,0 +1,14 @@
+{
+  "Great Plague of Verathia": {
+    "era": "Age of Ruin",
+    "duration": "12 years",
+    "effects": ["collapse of trade", "rise of necromancy"],
+    "key_figures": ["High Priestess Lira", "Lord Calvenor"],
+    "summary": "A calamitous plague that reshaped the political landscape of Verathia."
+  },
+  "Crystal Lake": {
+    "era": "Before the Sundering",
+    "description": "A small mountain lake that glows faintly at night. Said to be watched by an ancient dragon.",
+    "notes": ["Prized source of magical crystalfish", "Local fishermen avoid full moons"]
+  }
+}
